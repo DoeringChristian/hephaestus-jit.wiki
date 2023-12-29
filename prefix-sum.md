@@ -1,0 +1,1 @@
+We compared our implementation of the prefix sum algorithm in Vulkan with that of mitsuba's implementation in CUDA.
